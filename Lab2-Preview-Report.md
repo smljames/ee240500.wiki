@@ -1,3 +1,4 @@
+# **Lab2 Preview Report**
 ## Topics
 * **Booting process of an embedded system board**
 * **OS kernel and file system**
