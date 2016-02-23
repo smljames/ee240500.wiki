@@ -10,17 +10,25 @@
   這次實驗的目標是利用 kermit，U-boot 對 Nitrogen6X 啟動嵌入式系統。有兩種方法。  
   以下為此 lab 將會用到的 工具/軟體 簡介：
 
-  * kermit: 檔案運輸協議，用於在PC之間交換檔案的一種簡單的檔案運輸協議。
+  **kermit**  
+  檔案運輸協議，用於在PC之間交換檔案的一種簡單的檔案運輸協議。
 
-  * c-kermit: 此實驗將安裝。可用於網路通訊、串口通信的工具。支援 kermit 文件傳輸協議，內建 FTP、HTTP 客戶端功能及 ssh 接口。
+  **c-kermit**  
+  此實驗將安裝。可用於網路通訊、串口通信的工具。支援 kermit 文件傳輸協議，內建 FTP、HTTP 客戶端功能及 ssh 接口。
 
-  * bootloader: 啟動程式。BIOS 開機完成後，bootloader 就接手初始化硬體裝置、建立記憶體空間的對映，以便為作業系統內核準備好正確的軟硬體環境。
+  **bootloader**  
+  啟動程式。BIOS 開機完成後，bootloader 就接手初始化硬體裝置、建立記憶體空間的對映，以便為作業系統內核準備好正確的軟硬體環境。
 
-  * U-boot: 嵌入式系統一般沒有通用的 bootloader，而 U-boot是功能強大的 bootloader 開發軟件。bootloader 通過某些通信手段將內核映像或跟文件系統映像等，從 PC 機中下載到目標版的 FLASH 中。用戶可以利用 bootloader 提供的一些命令接口來完成自己想要的操作。
+  **U-boot**  
+  嵌入式系統一般沒有通用的 bootloader，而 U-boot是功能強大的 bootloader 開發軟件。bootloader 通過某些通信手段將內核映像或跟文件系統映像等，從 PC 機中下載到目標版的 FLASH 中。用戶可以利用 bootloader 提供的一些命令接口來完成自己想要的操作。
 
-  * TFTP server: TFTP，Trivial File Transfer Protocol。有時候臨時需要暫時性的分享檔案，就可以使用 TFTP Server，這款軟體可以幫助使用者輕鬆完成分享檔案的動作，並且具有較高的安全性。
+  **TFTP server**  
+  TFTP，Trivial File Transfer Protocol。有時候臨時需要暫時性的分享檔案，就可以使用 TFTP Server，這款軟體可以幫助使用者輕鬆完成分享檔案的動作，並且具有較高的安全性。
 
-  * rootfs: Root Fils System。Linux 中的根文件系統，包括根文件目錄 ’/’、系統相關的配置文件目錄 /etc、存放系統啟動相關配置的 /etc/init、存放系統相關的工具 /sbin、存在用戶的工具 /usr/bin 等等，諸如此類的文件夾和文件。
+  **rootfs**  
+  Root Fils System。Linux 中的根文件系統，包括根文件目錄 ’/’、系統相關的配置文件目錄 /etc、存放系統啟動相關配置的 /etc/init、存放系統相關的工具 /sbin、存在用戶的工具 /usr/bin 等等，諸如此類的文件夾和文件。
+
+  以下為兩種方法啟動嵌入式系統：
 
   **第一種方法 (Block Devices)**
 
