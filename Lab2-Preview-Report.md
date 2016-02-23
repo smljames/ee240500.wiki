@@ -20,7 +20,7 @@
 
   * rootfs: Root Fils System。Linux 中的根文件系統，包括根文件目錄 ’/’、系統相關的配置文件目錄 /etc、存放系統啟動相關配置的 /etc/init、存放系統相關的工具 /sbin、存在用戶的工具 /usr/bin 等等，諸如此類的文件夾和文件。
 
-  **第一種方法**
+  **第一種方法 (Block Devices)**
 
   1. 安裝 kermit，再編輯 ~/.kermrc 並輸入 lab 裡提供的設定指令。  
    執行並確認 kermit 正常運行。
@@ -39,7 +39,7 @@
 
   5. 輸入 root 登入後，查看板子的 IP 位址，確認網路連線。  
 
-  **第二種方法**  
+  **第二種方法 (Flash Devices)**  
 
   1. 先從 host 用 tftp 下載  kernel 和 Ramdisk rootfs files，再來啟動板子後用 tftpboot 下載 kernel 和 Ramdisk rootfs files，就可以用這些來啟動板子了。
 
