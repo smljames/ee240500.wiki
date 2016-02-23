@@ -14,6 +14,8 @@
 
   * c-kermit: 此實驗將安裝。可用於網路通訊、串口通信的工具。支援 kermit 文件傳輸協議，內建 FTP、HTTP 客戶端功能及 ssh 接口。
 
+  * bootloader: 啟動程式。BIOS 開機完成後，bootloader 就接手初始化硬體裝置、建立記憶體空間的對映，以便為作業系統內核準備好正確的軟硬體環境。
+
   * U-boot: 嵌入式系統一般沒有通用的 bootloader，而 U-boot是功能強大的 bootloader 開發軟件。bootloader 通過某些通信手段將內核映像或跟文件系統映像等，從 PC 機中下載到目標版的 FLASH 中。用戶可以利用 bootloader 提供的一些命令接口來完成自己想要的操作。
 
   * TFTP server: TFTP，Trivial File Transfer Protocol。有時候臨時需要暫時性的分享檔案，就可以使用 TFTP Server，這款軟體可以幫助使用者輕鬆完成分享檔案的動作，並且具有較高的安全性。
