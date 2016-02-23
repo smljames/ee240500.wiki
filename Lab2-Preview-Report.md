@@ -7,7 +7,7 @@
 
 * **Introduction** 
  
-  這次實驗的目標是利用 kermit，U-boot 對 Nitrogen6X 啟動嵌入式系統。  
+  這次實驗的目標是利用 kermit，U-boot 對 Nitrogen6X 啟動嵌入式系統。有兩種方法。  
   以下為此 lab 將會用到的 工具/軟體 簡介：
 
   * kermit: 檔案運輸協議，用於在PC之間交換檔案的一種簡單的檔案運輸協議。
