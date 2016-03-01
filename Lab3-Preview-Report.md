@@ -37,13 +37,20 @@
 
 ## **CMake**  
 * **Introduction**  
-  「CMake」這個名字是 **cross platform make** 的縮寫。雖然名字中含有 make，但是 CMake 和 Unix 上常見的「make」系統是分開的，而且更為高階。 CMake 並不直接建構出最終的軟體，而是依照平台、編譯器產生標準的建構檔，然後再依一般的建置方式使用。  
+  「CMake」這個名字是 **cross platform make** 的縮寫。雖然名字中含有 make，但是 CMake 和 Unix 上常見的「make」系統是分開的，而且更為高階。   
+  CMake 並不直接建構出最終的軟體，而是**依照平台、編譯器產生標準的建構檔**，例如 Makefile 或 Visual Studio .Net 的專案檔 (sln 專案檔)，然後再依一般的建置方式使用。  
   CMake 的重要特色，就是因為它的簡單與彈性，而且是支援跨平台的建構系統。  
 
   以下為此 lab 將會用到的 工具/軟體 簡介：  
 
   **make -j 指令**  
-  
+  -j，指定**並行工作**的 jobs 數量。利用 **make -j** 提高編譯 kernel 速度。  
+
 * **Related parts of our lab**  
   在此次 lab 中我們將用 cmake 設定 OpenCV 的 auto cross-compile。  
-  當我們載好 OpenCV source 之後，到 `$PRJROOT/opencv/opencv-2.4.11/build` 目錄下
+  當我們載好 OpenCV source 之後，到 `$PRJROOT/opencv/opencv-2.4.11/build` 目錄下，  
+  用 cmake 指令產生 Makefile，接著再用 make 指令編譯。  
+  完成後就可以進行 test 的步驟了。  
+
+* **Questions about the topic or our lab**  
+  目前沒有。
