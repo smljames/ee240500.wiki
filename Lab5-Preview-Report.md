@@ -58,6 +58,7 @@
 
   Ruby on Rails是一種結合Ruby語言與Rails平台的一種網頁程式語言，Ruby語言以自然、簡潔、快速著稱，全面支援物件導向程式設計，而Rails則是Ruby廣泛應用方式之一，在Rails平台上設計出一套獨特的MVC開發架構，採取模型（Model）、外觀（View）、控制器（Controller）分離的開發方式，不但減少了開發中的問題，更簡化了許多繁複的動作。
 * **Related parts of our lab**  
+
 * **Questions about the topic or our lab**  
   web framework的概念還是不懂。
 
