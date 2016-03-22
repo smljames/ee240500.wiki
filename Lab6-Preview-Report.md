@@ -20,6 +20,7 @@
   首先必須安裝一些必要的 package 讓 bitbake 可以用。  
   接著用 bitbake 去 build 已經準備好的 image，這將會耗一點時間。當我們 build 好 image 之後，會有 rootfs、kernel 和 dtb 的相關檔案，這些檔案就是下一步我們要用來開機的檔案。  
   利用 tftp 將 kernel 和 dtb 檔接收到板子上，並將剛剛建好的 rootfs 的 tar.bz2 壓縮檔，解壓縮到 $PRJROOT/rootfs-yocto/，再用soft link 將 $PRJROOT/rootfs-yocto/ 連結到 /mnt/rfs 下，接著重新開機之後就可以使用新的 rootfs 了。  
-
+  Yocto 好用的地方就在於，這個專案可以幫助使用者自行增加需要的 package 或是創造一個 custom layer。在此次 lab 我們會自行加上 ssh server，和創造一個範例用的 custom layer。
 * **Questions about the topic or our lab**  
+  這次實驗跟期中期末的 Project 是否有很大相關？
   
