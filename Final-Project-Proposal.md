@@ -1,7 +1,7 @@
 # Showy Dancing Robot
 
 ### **Objective**
-由 Boe-Bot Robot 放出音樂，再利用光敏電阻感測 spot light 光源，Boe-Bot Robot 將會到 spot light 下跟著音樂跳舞。Webcam 辨認手勢，讓 Boe-Bot Robot 可以切換歌曲及跳舞風格。
+由 Boe-Bot Robot 放出音樂，再利用光敏電阻感測 spotlight 光源，Boe-Bot Robot 將會到 spot light 下跟著音樂跳舞。Webcam 辨認手勢，讓 Boe-Bot Robot 可以切換歌曲及跳舞風格。
 
 ### **List of software or hardware components**
 * **Software**  
